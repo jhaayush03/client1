@@ -1,0 +1,571 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Header Styles */
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.main-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 4rem;
+    font-weight: 700;
+    color: #d63384;
+    text-shadow: 3px 3px 6px rgba(214, 51, 132, 0.3);
+    animation: bounceIn 2s ease-out, glow 3s ease-in-out infinite alternate;
+    margin-bottom: 1rem;
+}
+
+.sparkle-animation {
+    font-size: 2rem;
+    animation: sparkle 2s ease-in-out infinite;
+    display: inline-block;
+}
+
+/* Birthday Content */
+.birthday-content {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.birthday-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    padding: 3rem;
+    box-shadow: 0 20px 40px rgba(214, 51, 132, 0.2);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 182, 193, 0.3);
+    max-width: 600px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.birthday-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 30px 60px rgba(214, 51, 132, 0.3);
+}
+
+.birthday-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255, 182, 193, 0.1), transparent);
+    animation: shimmer 3s ease-in-out infinite;
+}
+
+.card-inner {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.birthday-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+.birthday-subtitle {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    color: #d63384;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.birthday-message {
+    font-size: 1.1rem;
+    color: #6c757d;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* Wishes Container */
+.wishes-container {
+    margin: 2rem 0;
+}
+
+.wish-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0;
+    padding: 1rem;
+    background: linear-gradient(135deg, #ffc0cb, #ffb6c1);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.wish-item:hover {
+    transform: translateX(10px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(214, 51, 132, 0.2);
+}
+
+.wish-icon {
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.wish-text {
+    font-weight: 400;
+    color: #d63384;
+}
+
+/* Birthday Cake */
+.birthday-cake {
+    margin: 2rem auto;
+    position: relative;
+    width: 150px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.cake-base {
+    width: 120px;
+    height: 60px;
+    background: linear-gradient(135deg, #f8d7da, #f5c2c7);
+    border-radius: 10px;
+    position: relative;
+    border: 3px solid #d63384;
+}
+
+.cake-layer {
+    position: absolute;
+    top: -20px;
+    left: 10px;
+    width: 100px;
+    height: 30px;
+    background: linear-gradient(135deg, #ffc0cb, #ffb6c1);
+    border-radius: 10px;
+    border: 2px solid #d63384;
+}
+
+.candle {
+    position: absolute;
+    width: 6px;
+    height: 25px;
+    background: #ffd700;
+    border-radius: 3px;
+    top: -45px;
+}
+
+.candle:nth-child(3) { left: 35px; }
+.candle:nth-child(4) { left: 55px; }
+.candle:nth-child(5) { left: 75px; }
+
+.flame {
+    position: absolute;
+    width: 8px;
+    height: 10px;
+    background: radial-gradient(circle, #ff6b35, #ff4757);
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    top: -55px;
+    animation: flicker 1s ease-in-out infinite alternate;
+}
+
+.flame:nth-child(6) { left: 34px; }
+.flame:nth-child(7) { left: 54px; }
+.flame:nth-child(8) { left: 74px; }
+
+/* Footer */
+.footer {
+    text-align: center;
+    position: relative;
+}
+
+.signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: #d63384;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(214, 51, 132, 0.2);
+}
+
+.love-animation {
+    font-size: 1.5rem;
+    animation: heartbeat 1.5s ease-in-out infinite;
+    margin-top: 0.5rem;
+}
+
+/* Floating Hearts Background */
+.floating-hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #ff69b4;
+    transform: rotate(-45deg);
+    opacity: 0.7;
+    animation: floatUp 6s ease-in-out infinite;
+}
+
+.heart:before,
+.heart:after {
+    content: '';
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: #ff69b4;
+    border-radius: 50%;
+    transform: rotate(-45deg);
+}
+
+.heart:after {
+    left: -10px;
+}
+
+.heart:before {
+    top: -10px;
+}
+
+.heart:nth-child(1) { left: 10%; animation-delay: 0s; font-size: 15px; }
+.heart:nth-child(2) { left: 20%; animation-delay: 1s; font-size: 18px; }
+.heart:nth-child(3) { left: 30%; animation-delay: 2s; font-size: 12px; }
+.heart:nth-child(4) { left: 40%; animation-delay: 3s; font-size: 20px; }
+.heart:nth-child(5) { left: 50%; animation-delay: 4s; font-size: 16px; }
+.heart:nth-child(6) { left: 60%; animation-delay: 5s; font-size: 14px; }
+.heart:nth-child(7) { left: 70%; animation-delay: 1.5s; font-size: 22px; }
+.heart:nth-child(8) { left: 80%; animation-delay: 2.5s; font-size: 13px; }
+
+/* Floating Balloons */
+.floating-balloons {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.balloon {
+    position: absolute;
+    width: 30px;
+    height: 40px;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    animation: floatBalloon 8s ease-in-out infinite;
+}
+
+.balloon1 {
+    background: #ff69b4;
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.balloon2 {
+    background: #ff1493;
+    left: 85%;
+    animation-delay: 2s;
+}
+
+.balloon3 {
+    background: #ffc0cb;
+    left: 15%;
+    animation-delay: 4s;
+}
+
+.balloon4 {
+    background: #ffb6c1;
+    left: 75%;
+    animation-delay: 6s;
+}
+
+/* Confetti */
+.confetti {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.confetti-piece {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #ff69b4;
+    animation: confettiFall 3s ease-in-out infinite;
+}
+
+.confetti-piece:nth-child(odd) { background: #ffc0cb; }
+.confetti-piece:nth-child(3n) { background: #ff1493; }
+.confetti-piece:nth-child(4n) { background: #ffb6c1; }
+.confetti-piece:nth-child(5n) { background: #da70d6; }
+
+.confetti-piece:nth-child(1) { left: 10%; animation-delay: 0s; }
+.confetti-piece:nth-child(2) { left: 20%; animation-delay: 0.5s; }
+.confetti-piece:nth-child(3) { left: 30%; animation-delay: 1s; }
+.confetti-piece:nth-child(4) { left: 40%; animation-delay: 1.5s; }
+.confetti-piece:nth-child(5) { left: 50%; animation-delay: 2s; }
+.confetti-piece:nth-child(6) { left: 60%; animation-delay: 2.5s; }
+.confetti-piece:nth-child(7) { left: 70%; animation-delay: 0.3s; }
+.confetti-piece:nth-child(8) { left: 80%; animation-delay: 0.8s; }
+.confetti-piece:nth-child(9) { left: 90%; animation-delay: 1.3s; }
+.confetti-piece:nth-child(10) { left: 15%; animation-delay: 1.8s; }
+
+/* Play Music Button */
+.play-music-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+    transition: all 0.3s ease;
+    z-index: 100;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.play-music-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.4);
+}
+
+.play-music-btn.hidden {
+    display: none;
+}
+
+/* Animations */
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.3) translateY(-50px);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.1) translateY(0);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: 3px 3px 6px rgba(214, 51, 132, 0.3);
+    }
+    100% {
+        text-shadow: 3px 3px 20px rgba(214, 51, 132, 0.6), 0 0 30px rgba(255, 105, 180, 0.4);
+    }
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.2) rotate(180deg);
+        opacity: 0.8;
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+    25% {
+        transform: scale(1.1);
+    }
+    50% {
+        transform: scale(1);
+    }
+    75% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes floatUp {
+    0% {
+        bottom: -100px;
+        opacity: 0;
+        transform: rotate(-45deg) scale(0);
+    }
+    50% {
+        opacity: 1;
+        transform: rotate(-45deg) scale(1);
+    }
+    100% {
+        bottom: 100vh;
+        opacity: 0;
+        transform: rotate(-45deg) scale(0);
+    }
+}
+
+@keyframes floatBalloon {
+    0% {
+        bottom: -50px;
+        transform: translateX(0px);
+    }
+    50% {
+        transform: translateX(20px);
+    }
+    100% {
+        bottom: 100vh;
+        transform: translateX(-10px);
+    }
+}
+
+@keyframes confettiFall {
+    0% {
+        top: -10px;
+        transform: rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        top: 100vh;
+        transform: rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@keyframes flicker {
+    0% {
+        transform: rotate(-2deg) scale(1);
+    }
+    100% {
+        transform: rotate(2deg) scale(1.1);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+    100% {
+        transform: translateX(100%) translateY(100%) rotate(45deg);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .birthday-card {
+        padding: 2rem;
+        margin: 0 1rem;
+    }
+    
+    .birthday-subtitle {
+        font-size: 2rem;
+    }
+    
+    .birthday-message {
+        font-size: 1rem;
+    }
+    
+    .signature {
+        font-size: 1.5rem;
+    }
+    
+    .play-music-btn {
+        font-size: 0.9rem;
+        padding: 12px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .birthday-subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .birthday-card {
+        padding: 1.5rem;
+    }
+    
+    .wish-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .wish-icon {
+        margin-right: 0;
+        margin-bottom: 0.5rem;
+    }
+}
